@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(javac -d out src/**/*.java)",
+      "Bash(java -cp out Main)"
+    ]
+  }
+}
